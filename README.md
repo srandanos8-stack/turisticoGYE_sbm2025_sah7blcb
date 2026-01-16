@@ -1,0 +1,1 @@
+# turisticoGYE_sbm2025_sah7blcb
